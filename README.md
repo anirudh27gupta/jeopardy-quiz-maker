@@ -1,9 +1,59 @@
-# Quiz Studio
+# Quiz Studio 3
 
-Open `index.html` in a modern browser or serve this folder with any static web host. No server or account is required for the builder. The browser stores one current draft locally; download a project JSON file to keep a portable backup or move it to another computer. The Open button also accepts project files created by the earlier quiz builder.
+A visual quiz builder with a Node.js development server, npm build and test commands, a browser quiz library, and standalone offline HTML presentations.
 
-Create a quiz, rename categories in the sidebar, and select a question. Add text, shapes or media, then select an element and drag its top-left move handle or bottom-right resize handle. Double-click text to edit it; use the right panel for formatting, rotation, opacity, layering and duplication. Select the slide background to see five editable templates. Applying a template replaces the current slide's contents after confirmation. Add question and answer slides from the bottom strip. Swap score moves the entire question and answer to another score in the same category.
+## Start the website
 
-Export HTML creates one play-only file with media embedded. Open it locally in a modern browser. Play progress is stored in that browser when available; use Reset or Undo last on the wall. Arrow keys navigate slides and Escape returns to the wall. Browser storage can be cleared by the user or limited by browser settings; save project files for backup. Some browsers restrict local file storage or large media files.
+Supported Node.js versions are 20.19+, 22.13+, or 24 and newer. In this folder:
 
-The editor supports free positioning, resizing, basic text formatting, shapes, backgrounds and media. It is not a full replacement for Canva. The fonts offered are common system fonts, so appearance can vary between computers.
+```sh
+npm install
+npm start
+```
+
+Open **http://127.0.0.1:5173**. Set the PORT environment variable to change the port. Quizzes and media stay in the browser; there is no account or cloud synchronization service.
+
+The prebuilt root `index.html` can also be opened directly. Keep `studio.js` and `studio.css` next to it. Browser storage is tied to the URL and browser profile: a file opened directly and the website on localhost have separate libraries. Use a project file to move between them.
+
+## Design the presentation
+
+1. Choose categories, questions per category and shared scores. Eight complete themes are included: After Hours, Electric Violet, The Editorial, Deep Dive, Pop Quiz, Monochrome, Golden Hour and Arcade Club.
+2. Customize the opening pages. Add, duplicate, reorder or remove them. New quizzes include a welcome page and instructions before the wall.
+3. Select **Category wall** to edit its heading, subtitle, colors, font, columns, corner radius and tile style.
+4. Select a question. Question and answer pages appear together in the bottom strip. Add multiple pages to either sequence. **Swap question** exchanges the complete question and answer with another score slot in the same category.
+5. Select **Safety slide** to customize the shared pause page. It is automatically inserted between the final question page and first answer page for every question. Next, Space and the right arrow do not reveal the answer from this page. The quizmaster explicitly clicks **Reveal answer**.
+
+## Editor controls
+
+- Drag elements to position them; drag the lower-right handle to resize. Double-click text to edit it.
+- Shift-click to select several elements. Set fonts, sizes, bold/italic/underline, alignment, line height, letter spacing, fill, borders, corners, opacity, rotation and shadows in the right panel.
+- Add local images, audio and video; they are embedded in the project and HTML export. Contain/Cover controls image and video fit. Playback depends on the codecs supported by the projection browser.
+- Use **Layers** to select covered elements. Bring elements to the front/back, duplicate them, or lock them. Alignment controls position elements against the page. Grid mode snaps dragging to a 2% grid. Zoom ranges from 40% to 180%.
+- Six page layouts: Spotlight, Split, Editorial, Cards, Image + Text and Blank. Layouts replace a page’s elements and can be undone. Whole-project themes update colors and fonts while preserving content and positions.
+- Ctrl/Cmd+Z: undo. Ctrl/Cmd+Shift+Z: redo. Ctrl/Cmd+D: duplicate. Ctrl/Cmd+C/V: copy/paste elements. Delete removes unlocked selections. Arrows nudge; Shift+arrows nudge farther. Undo keeps 25 changes during the current editing session.
+- Fonts use common installed system fonts; appearance can differ if a font is unavailable on another computer. Custom font uploads, rich text within a single text box, animation timelines and real-time collaboration are not included.
+
+## Saving and playing
+
+Drafts save automatically to IndexedDB. The home screen lists multiple quizzes. **Project file** downloads an editable backup; **Open project** imports current and older JSON projects as a new copy. Older drafts are migrated when accessible under the same browser origin. Keep project backups for important quizzes, since clearing browser data removes local drafts.
+
+**Export HTML** creates one play-only file with styles, content and media embedded. It requires no Node.js, server or internet connection during play. Preview uses separate in-memory progress.
+
+Opening pages lead into the wall. Different scores show score tiles; equal scores open questions in entered order. Every answer sequence has a safety slide before it. After the answers, play returns to the wall. Used questions and exhausted categories remain visible and can be reopened. Progress persists where browser storage is supported. Undo last, Reset progress and Opening pages are available on the wall. Arrow keys navigate, Escape returns to the wall, and Fullscreen uses the browser’s fullscreen feature.
+
+The ready-to-play `examples/evening-of-curiosity.html` has nine questions and a matching editable `.project.json` file.
+
+## Development and deployment
+
+```sh
+npm test
+npm run build
+npm run check
+node scripts/examples.cjs
+```
+
+Source files are in `src/`. Build refreshes root files and `dist/`; rebuild after source edits. Upload `dist/` to a static website host. The local Node server binds only to 127.0.0.1.
+
+The editor and player share the same slide renderer. Tests cover project migration, themes, safe answer reveals, offline export, editor interactions and draft persistence. DOM tests use jsdom and fake-indexeddb, which are development-only dependencies. No runtime CDN or package requests are needed by the presentation.
+
+Browser visual and real media-playback verification is still outstanding: local HTTP requests timed out in the authoring environment. Automated DOM tests do not replace a visual browser check.

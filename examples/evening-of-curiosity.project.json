@@ -1,0 +1,1219 @@
+{
+  "version": 3,
+  "id": "qmxun960fcnh8ts1",
+  "title": "An Evening of Curiosity",
+  "updated": 1797698471343,
+  "themeId": "afterhours",
+  "intro": [
+    {
+      "id": "qmxun960fv2bcl0g",
+      "background": "#151c2e",
+      "gradient": "",
+      "elements": [
+        {
+          "id": "qmxun960fl5nb9x0",
+          "type": "shape",
+          "x": 7,
+          "y": 16,
+          "w": 0.6,
+          "h": 67,
+          "fill": "#e8bd79",
+          "radius": 0
+        },
+        {
+          "id": "qmxun960fwje9w8l",
+          "type": "text",
+          "text": "WELCOME TO QUIZ NIGHT",
+          "x": 12,
+          "y": 18,
+          "w": 78,
+          "h": 8,
+          "font": "Georgia",
+          "size": 19,
+          "color": "#e8bd79",
+          "bold": true,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "eyebrow"
+        },
+        {
+          "id": "qmxun960fdqdeg8j",
+          "type": "text",
+          "text": "An Evening of Curiosity",
+          "x": 12,
+          "y": 35,
+          "w": 78,
+          "h": 39,
+          "font": "Georgia",
+          "size": 62,
+          "color": "#f6f2e9",
+          "bold": true,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "title"
+        },
+        {
+          "id": "qmxun960f6ryvcx1",
+          "type": "text",
+          "text": "Gather your team. Let the good questions begin.",
+          "x": 12,
+          "y": 81,
+          "w": 78,
+          "h": 10,
+          "font": "Georgia",
+          "size": 19,
+          "color": "#f6f2e9",
+          "bold": false,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "body"
+        }
+      ]
+    },
+    {
+      "id": "qmxun960fgz3jrxu",
+      "background": "#151c2e",
+      "gradient": "",
+      "elements": [
+        {
+          "id": "qmxun960fbbku475",
+          "type": "shape",
+          "x": 7,
+          "y": 16,
+          "w": 0.6,
+          "h": 67,
+          "fill": "#e8bd79",
+          "radius": 0
+        },
+        {
+          "id": "qmxun960fq5qlepq",
+          "type": "text",
+          "text": "HOW TO PLAY",
+          "x": 12,
+          "y": 18,
+          "w": 78,
+          "h": 8,
+          "font": "Georgia",
+          "size": 19,
+          "color": "#e8bd79",
+          "bold": true,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "eyebrow"
+        },
+        {
+          "id": "qmxun960fauu9mtq",
+          "type": "text",
+          "text": "Choose a category.\nMake your answer count.",
+          "x": 12,
+          "y": 35,
+          "w": 78,
+          "h": 39,
+          "font": "Georgia",
+          "size": 62,
+          "color": "#f6f2e9",
+          "bold": true,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "title"
+        },
+        {
+          "id": "qmxun960fmrrcj7v",
+          "type": "text",
+          "text": "Pick a category and score. Answer the question, then return to the wall.",
+          "x": 12,
+          "y": 81,
+          "w": 78,
+          "h": 10,
+          "font": "Georgia",
+          "size": 19,
+          "color": "#f6f2e9",
+          "bold": false,
+          "align": "left",
+          "lineHeight": 1.15,
+          "spacing": 0,
+          "role": "body"
+        }
+      ]
+    }
+  ],
+  "safety": {
+    "id": "qmxun960f9q12p6o",
+    "background": "#151c2e",
+    "gradient": "",
+    "elements": [
+      {
+        "id": "qmxun960fhmte22h",
+        "type": "shape",
+        "x": 7,
+        "y": 16,
+        "w": 0.6,
+        "h": 67,
+        "fill": "#e8bd79",
+        "radius": 0
+      },
+      {
+        "id": "qmxun960flch10gs",
+        "type": "text",
+        "text": "ANSWER UP NEXT",
+        "x": 12,
+        "y": 18,
+        "w": 78,
+        "h": 8,
+        "font": "Georgia",
+        "size": 19,
+        "color": "#e8bd79",
+        "bold": true,
+        "align": "left",
+        "lineHeight": 1.15,
+        "spacing": 0,
+        "role": "eyebrow"
+      },
+      {
+        "id": "qmxun960f7h0k7a9",
+        "type": "text",
+        "text": "Ready for the reveal?",
+        "x": 12,
+        "y": 35,
+        "w": 78,
+        "h": 39,
+        "font": "Georgia",
+        "size": 62,
+        "color": "#f6f2e9",
+        "bold": true,
+        "align": "left",
+        "lineHeight": 1.15,
+        "spacing": 0,
+        "role": "title"
+      },
+      {
+        "id": "qmxun960f6xm5l2j",
+        "type": "text",
+        "text": "Pause here. The quizmaster reveals the answer when ready.",
+        "x": 12,
+        "y": 81,
+        "w": 78,
+        "h": 10,
+        "font": "Georgia",
+        "size": 19,
+        "color": "#f6f2e9",
+        "bold": false,
+        "align": "left",
+        "lineHeight": 1.15,
+        "spacing": 0,
+        "role": "body"
+      }
+    ]
+  },
+  "scores": [
+    10,
+    20,
+    30
+  ],
+  "wall": {
+    "title": "Choose your curiosity.",
+    "subtitle": "Pick a category. The next discovery is yours.",
+    "background": "#151c2e",
+    "tile": "#242f48",
+    "accent": "#e8bd79",
+    "text": "#f6f2e9",
+    "font": "Georgia",
+    "columns": 3,
+    "radius": 18,
+    "style": "cards"
+  },
+  "cats": [
+    {
+      "name": "Around the World",
+      "qs": [
+        {
+          "q": [
+            {
+              "id": "qmxun960fc172b6g",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fkpivc1g",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fs9pr8xj",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fwfbbfzj",
+                  "type": "text",
+                  "text": "Which city is the capital of Japan?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fubh4jga",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960f7px055w",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fc1uu0u0",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fzm1xc5q",
+                  "type": "text",
+                  "text": "Tokyo.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960f5gkxfq8",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fuqf9a19",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fp3zkxnw",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fw974gsb",
+                  "type": "text",
+                  "text": "Which ocean lies between Africa and Australia?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fkuuuhtc",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fftho6jc",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fswbpsmc",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fw1ggwyp",
+                  "type": "text",
+                  "text": "The Indian Ocean.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960fca5jq9u",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fbfebs5z",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960frmut0d2",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fjd57ux0",
+                  "type": "text",
+                  "text": "Which country is home to the city of Florence?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960f940r2ok",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fiwfzhrn",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960f3ndx0au",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fn7gs2j4",
+                  "type": "text",
+                  "text": "Italy.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A Little Science",
+      "qs": [
+        {
+          "q": [
+            {
+              "id": "qmxun960foccoh4s",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960ffpy1ytd",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fcrth804",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960flgflf8c",
+                  "type": "text",
+                  "text": "What is the chemical formula for water?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fhyx0zcw",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960f6191sc0",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960frs79h3t",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fer4ev2a",
+                  "type": "text",
+                  "text": "H₂O.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960fvtld4fb",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fh1hifpr",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fmmglnfa",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fmzfj6c1",
+                  "type": "text",
+                  "text": "What force keeps the planets in orbit around the Sun?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fy2qzypz",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fymsummc",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fs0guo68",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fs13ct92",
+                  "type": "text",
+                  "text": "Gravity.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960f693yh9b",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fd969s6m",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fe25a7m5",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fevb95aw",
+                  "type": "text",
+                  "text": "Which organ pumps blood through the human body?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960ft294cfu",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960ftv4a1my",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960f5v11fi2",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fxit8nah",
+                  "type": "text",
+                  "text": "The heart.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arts & Letters",
+      "qs": [
+        {
+          "q": [
+            {
+              "id": "qmxun960frzxaz9w",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960f3shq545",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fbhrqspz",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960frhinpol",
+                  "type": "text",
+                  "text": "Who wrote Romeo and Juliet?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fmi6iagy",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fr576cr4",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fzjvf0ss",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fhtweqi7",
+                  "type": "text",
+                  "text": "William Shakespeare.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960fjsc4dg8",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960f7edj5hd",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fmely1x5",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fpeasvs5",
+                  "type": "text",
+                  "text": "How many strings does a standard violin have?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960fbf8m08d",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fqxd61zk",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960f8i9kou4",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960f0jmpsni",
+                  "type": "text",
+                  "text": "Four.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "q": [
+            {
+              "id": "qmxun960f1al4qpz",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960ffca1j52",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fkyhv788",
+                  "type": "text",
+                  "text": "THE QUESTION",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960fn9kfdaa",
+                  "type": "text",
+                  "text": "Which artist painted The Starry Night?",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ],
+          "a": [
+            {
+              "id": "qmxun960f5lf3nnx",
+              "background": "#151c2e",
+              "gradient": "",
+              "elements": [
+                {
+                  "id": "qmxun960fhsi3lt2",
+                  "type": "shape",
+                  "x": 7,
+                  "y": 16,
+                  "w": 0.6,
+                  "h": 67,
+                  "fill": "#e8bd79",
+                  "radius": 0
+                },
+                {
+                  "id": "qmxun960fdvnbysa",
+                  "type": "text",
+                  "text": "THE ANSWER",
+                  "x": 12,
+                  "y": 18,
+                  "w": 78,
+                  "h": 8,
+                  "font": "Georgia",
+                  "size": 19,
+                  "color": "#e8bd79",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "eyebrow"
+                },
+                {
+                  "id": "qmxun960feyxw2tk",
+                  "type": "text",
+                  "text": "Vincent van Gogh.",
+                  "x": 12,
+                  "y": 35,
+                  "w": 78,
+                  "h": 39,
+                  "font": "Georgia",
+                  "size": 62,
+                  "color": "#f6f2e9",
+                  "bold": true,
+                  "align": "left",
+                  "lineHeight": 1.15,
+                  "spacing": 0,
+                  "role": "title"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
