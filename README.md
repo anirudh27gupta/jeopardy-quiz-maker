@@ -1,4 +1,4 @@
-# Quiz Studio 3
+# Quizzard'z Wall
 
 A visual quiz builder with a Node.js development server, npm build and test commands, a browser quiz library, and standalone offline HTML presentations.
 
@@ -17,21 +17,22 @@ The prebuilt root `index.html` can also be opened directly. Keep `studio.js` and
 
 ## Design the presentation
 
-1. Choose categories, questions per category and shared scores. Eight complete themes are included: After Hours, Electric Violet, The Editorial, Deep Dive, Pop Quiz, Monochrome, Golden Hour and Arcade Club.
+1. Choose categories, questions per category and shared scores. Eighteen complete themes are included: After Hours, Electric Violet, The Editorial, Deep Dive, Pop Quiz, Monochrome, Golden Hour, Arcade Club, Velvet Cinema, Botanical Press, Sunburst Club, Signal Terminal, Lecture Hall, Midnight Stage, Paper Mint, High Voltage, Swiss Grid and Jukebox Retro.
 2. Customize the opening pages. Add, duplicate, reorder or remove them. New quizzes include a welcome page and instructions before the wall.
-3. Select **Category wall** to edit its heading, subtitle, colors, font, columns, corner radius and tile style.
+3. Select **Category wall**. Click its heading, subtitle or category names directly on the canvas to edit them; changes autosave and support undo/redo. Double-click a category tile to open its first question (or focus the tile and press Enter). Use the right panel for colors, font, columns, corner radius and tile style.
 4. Select a question. Question and answer pages appear together in the bottom strip. Add multiple pages to either sequence. **Swap question** exchanges the complete question and answer with another score slot in the same category.
 5. Select **Safety slide** to customize the shared pause page. It is automatically inserted between the final question page and first answer page for every question. Next, Space and the right arrow do not reveal the answer from this page. The quizmaster explicitly clicks **Reveal answer**.
 
 ## Editor controls
 
+- The editor uses the full window height, with Library, Undo/Redo, Project file, Preview and Export in the left panel. Question labels use compact 13px text and the bottom page strip defaults to 104px high; drag its divider to adjust it down to 72px. **Reset workspace** applies these defaults if you previously saved custom panel sizes.
 - Drag elements to position them; drag the lower-right handle to resize. Double-click text to edit it.
 - Shift-click to select several elements. Set fonts, sizes, bold/italic/underline, alignment, line height, letter spacing, fill, borders, corners, opacity, rotation and shadows in the right panel.
 - Add local images, audio and video; they are embedded in the project and HTML export. Contain/Cover controls image and video fit. Playback depends on the codecs supported by the projection browser.
-- Use **Layers** to select covered elements. Bring elements to the front/back, duplicate them, or lock them. Alignment controls position elements against the page. Grid mode snaps dragging to a 2% grid. Zoom ranges from 40% to 180%.
-- Six page layouts: Spotlight, Split, Editorial, Cards, Image + Text and Blank. Layouts replace a page’s elements and can be undone. Whole-project themes update colors and fonts while preserving content and positions.
+- Use **Layers** to select covered elements. Bring elements to the front/back, duplicate them, or lock them. Alignment controls position elements against the page. Grid mode snaps dragging to a 2% grid. Zoom ranges from 25% to 300%: use the buttons, **Fit to area**, Ctrl+wheel / trackpad pinch, or a two-finger touch pinch on the canvas. Drag the dividers beside the left panel, right panel and bottom strip (or focus one and use the arrow keys, Home and End; double-click resets it). Panel sizes and zoom are remembered in this browser separately from quizzes; **Reset workspace** restores the defaults.
+- Twelve page layouts: Spotlight, Split, Editorial, Cards, Image + text, Blank, Poster, Gallery frame, Duotone, Statement, Ribbon and Broadcast. Layouts replace a page’s elements and can be undone. Whole-project themes update colors and fonts while preserving content and positions.
 - Ctrl/Cmd+Z: undo. Ctrl/Cmd+Shift+Z: redo. Ctrl/Cmd+D: duplicate. Ctrl/Cmd+C/V: copy/paste elements. Delete removes unlocked selections. Arrows nudge; Shift+arrows nudge farther. Undo keeps 25 changes during the current editing session.
-- Fonts use common installed system fonts; appearance can differ if a font is unavailable on another computer. Custom font uploads, rich text within a single text box, animation timelines and real-time collaboration are not included.
+- Ten bundled open-license (SIL OFL 1.1) WOFF2 font families are included in `src/fonts/` with their licenses: Fraunces, Playfair Display, Lora, DM Sans, Plus Jakarta Sans, Space Grotesk, Bricolage Grotesque, Bebas Neue, Righteous and JetBrains Mono, alongside classic system fonts and fallbacks. Exported HTML embeds only the bundled font families and weights actually used in the quiz (including the wall). Custom font uploads, rich text within a single text box, animation timelines and real-time collaboration are not included.
 
 ## Saving and playing
 
@@ -39,7 +40,7 @@ Drafts save automatically to IndexedDB. The home screen lists multiple quizzes. 
 
 **Export HTML** creates one play-only file with styles, content and media embedded. It requires no Node.js, server or internet connection during play. Preview uses separate in-memory progress.
 
-Opening pages lead into the wall. Different scores show score tiles; equal scores open questions in entered order. Every answer sequence has a safety slide before it. After the answers, play returns to the wall. Used questions and exhausted categories remain visible and can be reopened. Progress persists where browser storage is supported. Undo last, Reset progress and Opening pages are available on the wall. Arrow keys navigate, Escape returns to the wall, and Fullscreen uses the browser’s fullscreen feature.
+Opening pages lead into the wall. Different scores show score tiles; equal scores open questions in entered order. Every answer sequence has a safety slide before it. After the answers, play returns to the wall. Used questions and exhausted categories remain visible and can be reopened. Progress persists where browser storage is supported. Undo last, Redo, Reset progress and Opening pages are available on the wall; Ctrl/Cmd+Z undoes and Ctrl/Cmd+Y or Ctrl/Cmd+Shift+Z redoes progress changes (including Reset) on the wall and score screens, never on slides. Category tiles list the scores still unplayed. Arrow keys navigate, Escape returns to the wall, and Fullscreen uses the browser’s fullscreen feature.
 
 The ready-to-play `examples/evening-of-curiosity.html` has nine questions and a matching editable `.project.json` file.
 

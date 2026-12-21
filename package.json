@@ -2,7 +2,7 @@
   "name": "quiz-studio",
   "version": "3.0.0",
   "private": true,
-  "description": "Visual quiz authoring and self-contained offline presentations",
+  "description": "Quizzard'z Wall — visual quiz authoring and self-contained offline presentations",
   "scripts": {
     "dev": "node scripts/server.cjs",
     "start": "node scripts/server.cjs",

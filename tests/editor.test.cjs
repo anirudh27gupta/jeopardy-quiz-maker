@@ -17,6 +17,38 @@ async function editor(idb=new IDBFactory()){
   async function create(){click('[data-action="create"]');value('[name="title"]','Test Night');value('[name="n"]',2);value('[name="x"]',2);$('#setup-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await until(()=>$('#stage-wrap'));}
   return {dom,w,$,click,value,read,create,errors,idb};
 }
+test('wall canvas: inline edits persist, sync controls, undo together, and appear in the presentation',async()=>{
+  const ui=await editor();try{
+    await ui.create();assert.equal(ui.$('.topbar'),null,'editor reclaims the branded header');
+    for(const action of ['home','undo','redo','project','preview','export'])assert(ui.$('.navigation [data-action="'+action+'"]'));
+    ui.click('[data-action="wall"]');
+    const edit=(selector,text)=>{const el=ui.$(selector);el.focus();el.textContent=text;el.dispatchEvent(new ui.w.Event('input',{bubbles:true}));return el;};
+    const original=ui.$('[data-wall-edit="title"]').textContent;
+    edit('[data-wall-edit="title"]','Choose');edit('[data-wall-edit="title"]','Choose a world');
+    assert.equal(ui.$('[data-prop="title"]').value,'Choose a world');
+    ui.click('[data-action="undo"]');assert.equal(ui.$('[data-wall-edit="title"]').textContent,original);
+    ui.click('[data-action="redo"]');assert.equal(ui.$('[data-wall-edit="title"]').textContent,'Choose a world');
+    edit('[data-wall-edit="subtitle"]','Your next adventure awaits').blur();
+    edit('[data-wall-name="1"]','Discovery & science').blur();assert.equal(ui.$('[data-category-name="1"]').value,'Discovery & science');
+    await until(()=>ui.$('#save-status').textContent==='Saved in this browser');const [p]=await ui.read();
+    assert.equal(p.wall.title,'Choose a world');assert.equal(p.wall.subtitle,'Your next adventure awaits');assert.equal(p.cats[1].name,'Discovery & science');
+    ui.click('[data-action="preview"]');const html=ui.$('#preview-frame').srcdoc;assert.match(html,/Choose a world/);assert.match(html,/Discovery & science/);assert(!html.includes('data-wall-edit'));ui.click('#close-modal');
+    edit('[data-wall-name="1"]','  ').blur();assert.equal(ui.$('[data-category-name="1"]').value,'Category 2');
+    assert.equal(ui.errors.length,0,ui.errors.map(e=>e.message).join('\n'));
+  }finally{ui.dom.window.close();}
+});
+
+test('wall canvas: double-click category or press Enter to open its first question',async()=>{
+  const ui=await editor();try{
+    await ui.create();ui.click('[data-action="wall"]');
+    ui.$('[data-wall-name="1"]').dispatchEvent(new ui.w.MouseEvent('dblclick',{bubbles:true}));
+    assert(ui.$('[data-question="1,0"]').classList.contains('active'));assert.match(ui.$('.editor-heading h2').textContent,/Category 2 \/ Question 1/);
+    ui.click('[data-action="wall"]');ui.$('[data-wall-category="0"]').dispatchEvent(new ui.w.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));
+    assert(ui.$('[data-question="0,0"]').classList.contains('active'));
+    assert.equal(ui.errors.length,0,ui.errors.map(e=>e.message).join('\n'));
+  }finally{ui.dom.window.close();}
+});
+
 test('editor: setup, template, typography, undo, opening slides, wall customization and score swap',async()=>{
   const ui=await editor();try{await ui.create();assert.equal(ui.$('#project-title').value,'Test Night');assert.equal(ui.w.document.querySelectorAll('[data-category-name]').length,2);
     ui.click('[data-action="design"]');ui.click('[data-theme="ocean"]');assert.equal(ui.$('#stage-wrap .slide-canvas').style.background,'rgb(6, 45, 60)');

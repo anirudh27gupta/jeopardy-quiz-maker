@@ -1,27 +1,28 @@
 {
   "version": 3,
-  "id": "qmxun960fcnh8ts1",
+  "id": "qmxvnsj6suifiz7l",
   "title": "An Evening of Curiosity",
-  "updated": 1797698471343,
+  "updated": 1797759841060,
   "themeId": "afterhours",
   "intro": [
     {
-      "id": "qmxun960fv2bcl0g",
+      "id": "qmxvnsj6scsi4zos",
       "background": "#151c2e",
       "gradient": "",
       "elements": [
         {
-          "id": "qmxun960fl5nb9x0",
+          "id": "qmxvnsj6s0g3z7kn",
           "type": "shape",
           "x": 7,
           "y": 16,
           "w": 0.6,
           "h": 67,
           "fill": "#e8bd79",
-          "radius": 0
+          "radius": 0,
+          "role": "accent"
         },
         {
-          "id": "qmxun960fwje9w8l",
+          "id": "qmxvnsj6sa94f2ll",
           "type": "text",
           "text": "WELCOME TO QUIZ NIGHT",
           "x": 12,
@@ -38,7 +39,7 @@
           "role": "eyebrow"
         },
         {
-          "id": "qmxun960fdqdeg8j",
+          "id": "qmxvnsj6sz18nj3p",
           "type": "text",
           "text": "An Evening of Curiosity",
           "x": 12,
@@ -55,12 +56,12 @@
           "role": "title"
         },
         {
-          "id": "qmxun960f6ryvcx1",
+          "id": "qmxvnsj6sxntam6x",
           "type": "text",
           "text": "Gather your team. Let the good questions begin.",
           "x": 12,
           "y": 81,
-          "w": 78,
+          "w": 76,
           "h": 10,
           "font": "Georgia",
           "size": 19,
@@ -71,25 +72,27 @@
           "spacing": 0,
           "role": "body"
         }
-      ]
+      ],
+      "pageRole": "title"
     },
     {
-      "id": "qmxun960fgz3jrxu",
+      "id": "qmxvnsj6ss6rxmzw",
       "background": "#151c2e",
       "gradient": "",
       "elements": [
         {
-          "id": "qmxun960fbbku475",
+          "id": "qmxvnsj6sb642ry1",
           "type": "shape",
           "x": 7,
           "y": 16,
           "w": 0.6,
           "h": 67,
           "fill": "#e8bd79",
-          "radius": 0
+          "radius": 0,
+          "role": "accent"
         },
         {
-          "id": "qmxun960fq5qlepq",
+          "id": "qmxvnsj6scta4j1y",
           "type": "text",
           "text": "HOW TO PLAY",
           "x": 12,
@@ -106,7 +109,7 @@
           "role": "eyebrow"
         },
         {
-          "id": "qmxun960fauu9mtq",
+          "id": "qmxvnsj6s15vs8rj",
           "type": "text",
           "text": "Choose a category.\nMake your answer count.",
           "x": 12,
@@ -123,12 +126,12 @@
           "role": "title"
         },
         {
-          "id": "qmxun960fmrrcj7v",
+          "id": "qmxvnsj6sb5w5oie",
           "type": "text",
           "text": "Pick a category and score. Answer the question, then return to the wall.",
           "x": 12,
           "y": 81,
-          "w": 78,
+          "w": 76,
           "h": 10,
           "font": "Georgia",
           "size": 19,
@@ -139,26 +142,28 @@
           "spacing": 0,
           "role": "body"
         }
-      ]
+      ],
+      "pageRole": "opening"
     }
   ],
   "safety": {
-    "id": "qmxun960f9q12p6o",
+    "id": "qmxvnsj6s12i3rnu",
     "background": "#151c2e",
     "gradient": "",
     "elements": [
       {
-        "id": "qmxun960fhmte22h",
+        "id": "qmxvnsj6sxc4eqhv",
         "type": "shape",
         "x": 7,
         "y": 16,
         "w": 0.6,
         "h": 67,
         "fill": "#e8bd79",
-        "radius": 0
+        "radius": 0,
+        "role": "accent"
       },
       {
-        "id": "qmxun960flch10gs",
+        "id": "qmxvnsj6sty05xsg",
         "type": "text",
         "text": "ANSWER UP NEXT",
         "x": 12,
@@ -175,7 +180,7 @@
         "role": "eyebrow"
       },
       {
-        "id": "qmxun960f7h0k7a9",
+        "id": "qmxvnsj6su0wu6nh",
         "type": "text",
         "text": "Ready for the reveal?",
         "x": 12,
@@ -192,12 +197,12 @@
         "role": "title"
       },
       {
-        "id": "qmxun960f6xm5l2j",
+        "id": "qmxvnsj6smtann0h",
         "type": "text",
         "text": "Pause here. The quizmaster reveals the answer when ready.",
         "x": 12,
         "y": 81,
-        "w": 78,
+        "w": 76,
         "h": 10,
         "font": "Georgia",
         "size": 19,
@@ -234,22 +239,23 @@
         {
           "q": [
             {
-              "id": "qmxun960fc172b6g",
+              "id": "qmxvnsj6s52sz8sq",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fkpivc1g",
+                  "id": "qmxvnsj6sxg8840m",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fs9pr8xj",
+                  "id": "qmxvnsj6sqcsgjcl",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -266,7 +272,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fwfbbfzj",
+                  "id": "qmxvnsj6spgliztt",
                   "type": "text",
                   "text": "Which city is the capital of Japan?",
                   "x": 12,
@@ -287,22 +293,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fubh4jga",
+              "id": "qmxvnsj6skp54m6n",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960f7px055w",
+                  "id": "qmxvnsj6s829b0do",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fc1uu0u0",
+                  "id": "qmxvnsj6s2g4w8nh",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -319,7 +326,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fzm1xc5q",
+                  "id": "qmxvnsj6slf892cu",
                   "type": "text",
                   "text": "Tokyo.",
                   "x": 12,
@@ -342,22 +349,23 @@
         {
           "q": [
             {
-              "id": "qmxun960f5gkxfq8",
+              "id": "qmxvnsj6s3ckus6b",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fuqf9a19",
+                  "id": "qmxvnsj6scjb15gm",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fp3zkxnw",
+                  "id": "qmxvnsj6sohbfxbd",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -374,7 +382,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fw974gsb",
+                  "id": "qmxvnsj6s4677j9p",
                   "type": "text",
                   "text": "Which ocean lies between Africa and Australia?",
                   "x": 12,
@@ -395,22 +403,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fkuuuhtc",
+              "id": "qmxvnsj6smb4kbsz",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fftho6jc",
+                  "id": "qmxvnsj6soosxpwa",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fswbpsmc",
+                  "id": "qmxvnsj6s3l1z63a",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -427,7 +436,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fw1ggwyp",
+                  "id": "qmxvnsj6scf19twm",
                   "type": "text",
                   "text": "The Indian Ocean.",
                   "x": 12,
@@ -450,22 +459,23 @@
         {
           "q": [
             {
-              "id": "qmxun960fca5jq9u",
+              "id": "qmxvnsj6suijpia6",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fbfebs5z",
+                  "id": "qmxvnsj6s0c73s6g",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960frmut0d2",
+                  "id": "qmxvnsj6smfv7vv0",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -482,7 +492,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fjd57ux0",
+                  "id": "qmxvnsj6svotoo8b",
                   "type": "text",
                   "text": "Which country is home to the city of Florence?",
                   "x": 12,
@@ -503,22 +513,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960f940r2ok",
+              "id": "qmxvnsj6sr5atc4h",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fiwfzhrn",
+                  "id": "qmxvnsj6swbadzfg",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960f3ndx0au",
+                  "id": "qmxvnsj6s7fhkswl",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -535,7 +546,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fn7gs2j4",
+                  "id": "qmxvnsj6s0l6zqvu",
                   "type": "text",
                   "text": "Italy.",
                   "x": 12,
@@ -563,22 +574,23 @@
         {
           "q": [
             {
-              "id": "qmxun960foccoh4s",
+              "id": "qmxvnsj6s748gn6n",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960ffpy1ytd",
+                  "id": "qmxvnsj6sllxiso3",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fcrth804",
+                  "id": "qmxvnsj6sjiwtfhn",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -595,7 +607,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960flgflf8c",
+                  "id": "qmxvnsj6srq3fwu4",
                   "type": "text",
                   "text": "What is the chemical formula for water?",
                   "x": 12,
@@ -616,22 +628,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fhyx0zcw",
+              "id": "qmxvnsj6sqesgvjf",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960f6191sc0",
+                  "id": "qmxvnsj6s0k5619m",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960frs79h3t",
+                  "id": "qmxvnsj6s8od706i",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -648,7 +661,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fer4ev2a",
+                  "id": "qmxvnsj6svu96vw5",
                   "type": "text",
                   "text": "H₂O.",
                   "x": 12,
@@ -671,22 +684,23 @@
         {
           "q": [
             {
-              "id": "qmxun960fvtld4fb",
+              "id": "qmxvnsj6sz7n2gke",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fh1hifpr",
+                  "id": "qmxvnsj6s05cjhjb",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fmmglnfa",
+                  "id": "qmxvnsj6sk4ecikp",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -703,7 +717,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fmzfj6c1",
+                  "id": "qmxvnsj6sw2cv1fh",
                   "type": "text",
                   "text": "What force keeps the planets in orbit around the Sun?",
                   "x": 12,
@@ -724,22 +738,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fy2qzypz",
+              "id": "qmxvnsj6sxyitcun",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fymsummc",
+                  "id": "qmxvnsj6s39hl564",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fs0guo68",
+                  "id": "qmxvnsj6slweq4s4",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -756,7 +771,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fs13ct92",
+                  "id": "qmxvnsj6snikdvtr",
                   "type": "text",
                   "text": "Gravity.",
                   "x": 12,
@@ -779,22 +794,23 @@
         {
           "q": [
             {
-              "id": "qmxun960f693yh9b",
+              "id": "qmxvnsj6sq9gl632",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fd969s6m",
+                  "id": "qmxvnsj6ssiidegg",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fe25a7m5",
+                  "id": "qmxvnsj6su74i9lz",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -811,7 +827,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fevb95aw",
+                  "id": "qmxvnsj6sn1sch1m",
                   "type": "text",
                   "text": "Which organ pumps blood through the human body?",
                   "x": 12,
@@ -832,22 +848,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960ft294cfu",
+              "id": "qmxvnsj6s5zid5dj",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960ftv4a1my",
+                  "id": "qmxvnsj6s3okt71g",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960f5v11fi2",
+                  "id": "qmxvnsj6sf009whr",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -864,7 +881,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fxit8nah",
+                  "id": "qmxvnsj6swsowrr6",
                   "type": "text",
                   "text": "The heart.",
                   "x": 12,
@@ -892,22 +909,23 @@
         {
           "q": [
             {
-              "id": "qmxun960frzxaz9w",
+              "id": "qmxvnsj6shxvujfi",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960f3shq545",
+                  "id": "qmxvnsj6s5o35qvj",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fbhrqspz",
+                  "id": "qmxvnsj6sxn5emsb",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -924,7 +942,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960frhinpol",
+                  "id": "qmxvnsj6spvjk5v4",
                   "type": "text",
                   "text": "Who wrote Romeo and Juliet?",
                   "x": 12,
@@ -945,22 +963,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fmi6iagy",
+              "id": "qmxvnsj6sazpox8n",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fr576cr4",
+                  "id": "qmxvnsj6sketysjv",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fzjvf0ss",
+                  "id": "qmxvnsj6suutiyjh",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -977,7 +996,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fhtweqi7",
+                  "id": "qmxvnsj6swwhlxgd",
                   "type": "text",
                   "text": "William Shakespeare.",
                   "x": 12,
@@ -1000,22 +1019,23 @@
         {
           "q": [
             {
-              "id": "qmxun960fjsc4dg8",
+              "id": "qmxvnsj6sfkx98xd",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960f7edj5hd",
+                  "id": "qmxvnsj6skk6ksdh",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fmely1x5",
+                  "id": "qmxvnsj6s7866hjo",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -1032,7 +1052,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fpeasvs5",
+                  "id": "qmxvnsj6szdy18e9",
                   "type": "text",
                   "text": "How many strings does a standard violin have?",
                   "x": 12,
@@ -1053,22 +1073,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960fbf8m08d",
+              "id": "qmxvnsj6su5rcio7",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fqxd61zk",
+                  "id": "qmxvnsj6ss7jmq3c",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960f8i9kou4",
+                  "id": "qmxvnsj6s3sixb6v",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -1085,7 +1106,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960f0jmpsni",
+                  "id": "qmxvnsj6swfksx86",
                   "type": "text",
                   "text": "Four.",
                   "x": 12,
@@ -1108,22 +1129,23 @@
         {
           "q": [
             {
-              "id": "qmxun960f1al4qpz",
+              "id": "qmxvnsj6sxku265e",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960ffca1j52",
+                  "id": "qmxvnsj6s461ok9r",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fkyhv788",
+                  "id": "qmxvnsj6ss2u8dsc",
                   "type": "text",
                   "text": "THE QUESTION",
                   "x": 12,
@@ -1140,7 +1162,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960fn9kfdaa",
+                  "id": "qmxvnsj6sr0gchff",
                   "type": "text",
                   "text": "Which artist painted The Starry Night?",
                   "x": 12,
@@ -1161,22 +1183,23 @@
           ],
           "a": [
             {
-              "id": "qmxun960f5lf3nnx",
+              "id": "qmxvnsj6s5tsw0hb",
               "background": "#151c2e",
               "gradient": "",
               "elements": [
                 {
-                  "id": "qmxun960fhsi3lt2",
+                  "id": "qmxvnsj6sdshfdut",
                   "type": "shape",
                   "x": 7,
                   "y": 16,
                   "w": 0.6,
                   "h": 67,
                   "fill": "#e8bd79",
-                  "radius": 0
+                  "radius": 0,
+                  "role": "accent"
                 },
                 {
-                  "id": "qmxun960fdvnbysa",
+                  "id": "qmxvnsj6scz9rdwt",
                   "type": "text",
                   "text": "THE ANSWER",
                   "x": 12,
@@ -1193,7 +1216,7 @@
                   "role": "eyebrow"
                 },
                 {
-                  "id": "qmxun960feyxw2tk",
+                  "id": "qmxvnsj6ss0ar951",
                   "type": "text",
                   "text": "Vincent van Gogh.",
                   "x": 12,

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "fraunces",
+    "family": "Fraunces",
+    "version": "5.3.2",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/fraunces-LICENSE.txt",
+    "category": "serif",
+    "fallback": "Georgia, serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "fraunces-400.woff2",
+      "700": "fraunces-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/fraunces"
+  },
+  {
+    "id": "playfair-display",
+    "family": "Playfair Display",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/playfair-display-LICENSE.txt",
+    "category": "serif",
+    "fallback": "Georgia, serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "playfair-display-400.woff2",
+      "700": "playfair-display-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/playfair-display"
+  },
+  {
+    "id": "lora",
+    "family": "Lora",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/lora-LICENSE.txt",
+    "category": "serif",
+    "fallback": "Georgia, serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "lora-400.woff2",
+      "700": "lora-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/lora"
+  },
+  {
+    "id": "dm-sans",
+    "family": "DM Sans",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/dm-sans-LICENSE.txt",
+    "category": "sans",
+    "fallback": "Arial, sans-serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "dm-sans-400.woff2",
+      "700": "dm-sans-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/dm-sans"
+  },
+  {
+    "id": "plus-jakarta-sans",
+    "family": "Plus Jakarta Sans",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/plus-jakarta-sans-LICENSE.txt",
+    "category": "sans",
+    "fallback": "Arial, sans-serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "plus-jakarta-sans-400.woff2",
+      "700": "plus-jakarta-sans-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/plus-jakarta-sans"
+  },
+  {
+    "id": "space-grotesk",
+    "family": "Space Grotesk",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/space-grotesk-LICENSE.txt",
+    "category": "display",
+    "fallback": "Arial, sans-serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "space-grotesk-400.woff2",
+      "700": "space-grotesk-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/space-grotesk"
+  },
+  {
+    "id": "bricolage-grotesque",
+    "family": "Bricolage Grotesque",
+    "version": "5.3.2",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/bricolage-grotesque-LICENSE.txt",
+    "category": "display",
+    "fallback": "Arial, sans-serif",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "bricolage-grotesque-400.woff2",
+      "700": "bricolage-grotesque-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/bricolage-grotesque"
+  },
+  {
+    "id": "bebas-neue",
+    "family": "Bebas Neue",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/bebas-neue-LICENSE.txt",
+    "category": "display",
+    "fallback": "Impact, Arial, sans-serif",
+    "weights": [
+      400
+    ],
+    "files": {
+      "400": "bebas-neue-400.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/bebas-neue"
+  },
+  {
+    "id": "righteous",
+    "family": "Righteous",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/righteous-LICENSE.txt",
+    "category": "display",
+    "fallback": "Arial, sans-serif",
+    "weights": [
+      400
+    ],
+    "files": {
+      "400": "righteous-400.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/righteous"
+  },
+  {
+    "id": "jetbrains-mono",
+    "family": "JetBrains Mono",
+    "version": "5.3.1",
+    "license": "OFL-1.1",
+    "licenseFile": "licenses/jetbrains-mono-LICENSE.txt",
+    "category": "mono",
+    "fallback": "'Courier New', monospace",
+    "weights": [
+      400,
+      700
+    ],
+    "files": {
+      "400": "jetbrains-mono-400.woff2",
+      "700": "jetbrains-mono-700.woff2"
+    },
+    "source": "https://www.npmjs.com/package/@fontsource/jetbrains-mono"
+  }
+]
